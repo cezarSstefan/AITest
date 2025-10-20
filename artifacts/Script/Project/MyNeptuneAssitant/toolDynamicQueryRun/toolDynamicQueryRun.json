@@ -1,0 +1,28 @@
+{
+	"id": "835a3525-73a4-f011-b3cd-000d3ab9d08b",
+	"createdAt": "2025-10-08T18:18:11.100Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"globalScripts": [],
+	"externalModules": [
+		{
+			"id": "internal_vm",
+			"name": "vm",
+			"contextname": "vm",
+			"path": "vm"
+		}
+	],
+	"entitySets": [],
+	"agents": [],
+	"apis": [],
+	"name": "toolDynamicQueryRun",
+	"ver": "25.10.08.1818",
+	"description": null,
+	"folder": "",
+	"content": "file:///content.js",
+	"useAsGlobalScript": false,
+	"lastRunSuccessful": false,
+	"isTypescript": false,
+	"language": "javascript",
+	"jsscriptGroup": "afda999c-63a4-f011-b3cd-000d3ab9d08b",
+	"package": "b8882326-aca9-f011-8e61-000d3ab674a1"
+}

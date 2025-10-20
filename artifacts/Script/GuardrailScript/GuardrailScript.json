@@ -1,0 +1,26 @@
+{
+	"id": "1841eea4-4bab-f011-8e61-000d3ab674a1",
+	"createdAt": "2025-10-17T11:23:03.663Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"globalScripts": [],
+	"externalModules": [],
+	"entitySets": [],
+	"agents": [],
+	"apis": [],
+	"name": "GuardrailScript",
+	"ver": "25.10.17.1124",
+	"description": null,
+	"folder": "",
+	"content": "file:///content.js",
+	"useAsGlobalScript": false,
+	"lastRunSuccessful": false,
+	"isTypescript": false,
+	"language": "javascript",
+	"jsscriptGroup": "afda999c-63a4-f011-b3cd-000d3ab9d08b",
+	"package": "b8882326-aca9-f011-8e61-000d3ab674a1",
+	"jsscriptGroupObj": {
+		"id": "afda999c-63a4-f011-b3cd-000d3ab9d08b",
+		"name": "MyNeptuneAssitant",
+		"ver": "25.10.20.1055"
+	}
+}

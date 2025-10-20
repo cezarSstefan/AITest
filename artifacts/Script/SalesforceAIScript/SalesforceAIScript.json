@@ -1,0 +1,34 @@
+{
+	"id": "7d5aa3aa-63a4-f011-b3cd-000d3ab9d08b",
+	"createdAt": "2025-10-08T16:27:23.010Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"globalScripts": [],
+	"externalModules": [],
+	"entitySets": [],
+	"agents": [],
+	"apis": [
+		{
+			"id": "dd4dda4a-6d0b-465f-e207-9e50064d59b0",
+			"parent": "3f20f77e-9da3-f011-b3cd-000d3ab9d08b",
+			"name": "/services/data/v53.0/query",
+			"contextname": "query",
+			"method": "GET"
+		}
+	],
+	"name": "SalesforceAIScript",
+	"ver": "25.10.08.1800",
+	"description": null,
+	"folder": "",
+	"content": "file:///content.js",
+	"useAsGlobalScript": false,
+	"lastRunSuccessful": false,
+	"isTypescript": false,
+	"language": "javascript",
+	"jsscriptGroup": "afda999c-63a4-f011-b3cd-000d3ab9d08b",
+	"package": "b8882326-aca9-f011-8e61-000d3ab674a1",
+	"jsscriptGroupObj": {
+		"id": "afda999c-63a4-f011-b3cd-000d3ab9d08b",
+		"name": "MyNeptuneAssitant",
+		"ver": "25.10.20.1055"
+	}
+}
